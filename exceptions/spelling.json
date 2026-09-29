@@ -23,6 +23,10 @@
   "firefox-for-android:mozilla-mobile/android-components/components/browser/errorpages/src/main/res/values/strings.xml:mozac_browser_errorpages_unknown_protocol_message": [
     "wxyz"
   ],
+  "firefox-for-android:mozilla-mobile/android-components/components/feature/prompts/src/main/res/values/strings.xml:mozac_feature_prompts_edit_credit_card_security_code_amex_error": [
+    "American",
+    "Express"
+  ],
   "firefox-for-android:mozilla-mobile/fenix/app/longfox/src/main/res/values/strings.xml:my_longest_fox_is": [
     "longfox"
   ],
@@ -66,6 +70,13 @@
   "firefox-for-android:mozilla-mobile/fenix/app/src/main/res/values/strings.xml:browser_menu_add_to_homescreen_xiaomi": [
     "Xiaomi"
   ],
+  "firefox-for-android:mozilla-mobile/fenix/app/src/main/res/values/strings.xml:credit_cards_cvv_amex_validation_error_message": [
+    "American",
+    "Express"
+  ],
+  "firefox-for-android:mozilla-mobile/fenix/app/src/main/res/values/strings.xml:customize_toggle_wrexham_widget": [
+    "Wrexham"
+  ],
   "firefox-for-android:mozilla-mobile/fenix/app/src/main/res/values/strings.xml:firefox_labs_title": [
     "Labs"
   ],
@@ -77,6 +88,10 @@
   ],
   "firefox-for-android:mozilla-mobile/fenix/app/src/main/res/values/strings.xml:microsurvey_uninstall_survey_title": [
     "disinstallando"
+  ],
+  "firefox-for-android:mozilla-mobile/fenix/app/src/main/res/values/strings.xml:nova_onboarding_sync_pairing_body": [
+    "firefox.com",
+    "pair"
   ],
   "firefox-for-android:mozilla-mobile/fenix/app/src/main/res/values/strings.xml:onboarding_add_on_dark_reader_name": [
     "Dark",
@@ -104,6 +119,9 @@
   ],
   "firefox-for-android:mozilla-mobile/fenix/app/src/main/res/values/strings.xml:private_mode_cfr_pos_button_text": [
     "Agg"
+  ],
+  "firefox-for-android:mozilla-mobile/fenix/app/src/main/res/values/strings.xml:wrexham_afc_team_name": [
+    "Wrexham"
   ],
   "firefox-for-ios:firefox-ios.xliff:clientbookmarkpanelstringsdesktop-bookmarks": [
     "pc"
@@ -200,6 +218,9 @@
   "firefox-for-ios:firefox-ios.xliff:sharedsupporting-filesen-uslprojeditaddressstringsaddresseseditaddressautofilladdressvillagetownshipv129": [
     "township"
   ],
+  "firefox-for-ios:firefox-ios.xliff:sharedsupporting-filesen-uslprojnativeerrorpagestringsnativeerrorpagesecuritycrossoriginpolicylearnmorelinkv162": [
+    "Cross-Origin-Opener-Policy"
+  ],
   "firefox-for-ios:firefox-ios.xliff:sharedsupporting-filesen-uslprojnativeerrorpagestringsnativeerrorpagewaybackerrordescriptionv154": [
     "Wayback",
     "Machine"
@@ -229,6 +250,12 @@
   ],
   "firefox-for-ios:firefox-ios.xliff:sharedsupporting-filesen-uslprojsettingsstringssettingssearchsuggestprivatesessiondescriptionv125": [
     "Suggest"
+  ],
+  "firefox-for-ios:firefox-ios.xliff:sharedsupporting-filesen-uslprojsettingsstringsvpnsettingsdatalimitaccessibilityvaluev161": [
+    "gigabyte"
+  ],
+  "firefox-for-ios:firefox-ios.xliff:sharedsupporting-filesen-uslprojsettingsstringsvpnsettingsdatausageaccessibilitylabelv160": [
+    "gigabyte"
   ],
   "firefox-for-ios:firefox-ios.xliff:sharedsupporting-filesen-uslprojsummarizerstringssummarizerapplebrandlabelv142": [
     "Intelligence"
@@ -807,6 +834,13 @@
     "AirPlay",
     "CarPlay"
   ],
+  "mozilla-vpn-client:mozillavpn.xliff:generatedl18nstrings_pcppvpnnetworkmanagerunavailablebody": [
+    "NetworkManager",
+    "NetworkManager"
+  ],
+  "mozilla-vpn-client:mozillavpn.xliff:generatedl18nstrings_pcppvpnnetworkmanagerunavailabletitle": [
+    "NetworkManager"
+  ],
   "mozilla-vpn-client:mozillavpn.xliff:generatedl18nstrings_pcppvpnpaymentmethodsamex": [
     "American",
     "Express"
@@ -837,6 +871,10 @@
   ],
   "mozilla-vpn-client:mozillavpn.xliff:generatedl18nstrings_pcppvpnsettingsobfuscationlwobody": [
     "WireGuard"
+  ],
+  "mozilla-vpn-client:mozillavpn.xliff:generatedl18nstrings_pcppvpnsettingsobfuscationnetworkmanageroutdated": [
+    "NetworkManager",
+    "NetworkManager"
   ],
   "mozilla-vpn-client:mozillavpn.xliff:generatedl18nstrings_pcppvpnsettingsobfuscationshadowsocksbody": [
     "Shadowsocks"
@@ -1348,6 +1386,9 @@
   ],
   "mozillaorg:en/firefox/products.ftl:firefox-products-0din-desc": [
     "GenAI"
+  ],
+  "mozillaorg:en/firefox/products.ftl:firefox-products-mozilla-ads-desc": [
+    "brand"
   ],
   "mozillaorg:en/firefox/products.ftl:firefox-products-otari-desc": [
     "failover",
